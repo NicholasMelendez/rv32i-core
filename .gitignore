@@ -1,0 +1,12 @@
+# Vivado project: rebuilt from rtl/ and tb/, never committed
+vivado/
+
+# Logs and simulator scratch files
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.vcd
+.Xil/
+xsim.dir/
